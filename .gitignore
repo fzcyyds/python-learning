@@ -1,0 +1,20 @@
+# uv / Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# 注：uv.lock 和 .python-version 应提交到 git，保证可复现构建，故不忽略
+
+# 构建产物
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# 输出文件
+*.log
+output/
