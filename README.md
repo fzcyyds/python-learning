@@ -8,7 +8,7 @@
 本工程通过 **13 门可实践课程** 系统覆盖 Python 常见用法，并以 **[uv](https://docs.astral.sh/uv/)** 作为唯一的 Python 环境管理工具。
 所有课程代码均可用 `uv run` 直接运行，**无需手动配置系统 Python**——Python 解释器由 uv 托管，工程间依赖完全隔离。
 
-仓库地址：<https://github.com/YOUR_GITHUB_USERNAME/python-learning>
+仓库地址：<https://github.com/fzcyyds/python-learning>
 
 ---
 
@@ -37,7 +37,7 @@ uv --version
 ### 2. 克隆仓库
 
 ```powershell
-git clone https://github.com/YOUR_GITHUB_USERNAME/python-learning.git
+git clone https://github.com/fzcyyds/python-learning.git
 cd python-learning
 ```
 
